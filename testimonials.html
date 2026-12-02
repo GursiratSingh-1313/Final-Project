@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f7f5ff">
+  <meta name="description" content="Read and share reviews for CareerColors on Google.">
+  <title>Testimonials — CareerColors</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="CareerColors home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">career<span>colors</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-navigation"><span></span><span></span></button>
+    <nav class="site-nav" id="primary-navigation" aria-label="Main navigation">
+      <a href="career.html">Career guidance</a><a href="growth.html">Personal growth</a><a href="parents.html">For parents</a><a href="testimonials.html" aria-current="page">Testimonials</a><a href="about.html">Meet Aastha</a><button class="nav-cta contact-toggle" type="button" aria-expanded="false" aria-controls="contact-popup">Contact us <span aria-hidden="true">↗</span></button>
+    </nav>
+    <div class="sidebar-mindmap" aria-hidden="true">
+      <p class="mindmap-label">A LITTLE MAP OF YOU</p>
+      <svg viewBox="0 0 190 160" role="presentation">
+        <g class="mindmap-lines">
+          <path d="M95 76 Q62 48 32 30"></path>
+          <path d="M95 76 Q127 46 158 30"></path>
+          <path d="M95 76 Q137 77 165 96"></path>
+          <path d="M95 76 Q95 109 95 132"></path>
+          <path d="M95 76 Q52 78 25 96"></path>
+        </g>
+        <circle class="mindmap-center" cx="95" cy="76" r="20"></circle>
+        <text class="mindmap-center-label" x="95" y="79">YOU</text>
+        <circle class="mindmap-node node-lime" cx="32" cy="30" r="8"></circle>
+        <circle class="mindmap-node node-pink" cx="158" cy="30" r="8"></circle>
+        <circle class="mindmap-node node-blue" cx="165" cy="96" r="8"></circle>
+        <circle class="mindmap-node node-lime" cx="95" cy="132" r="8"></circle>
+        <circle class="mindmap-node node-purple" cx="25" cy="96" r="8"></circle>
+        <text class="mindmap-label-text" x="32" y="14">SELF</text>
+        <text class="mindmap-label-text" x="158" y="14">VALUES</text>
+        <text class="mindmap-label-text" x="158" y="119">GROWTH</text>
+        <text class="mindmap-label-text" x="95" y="155">DIRECTION</text>
+        <text class="mindmap-label-text" x="25" y="119">STRENGTHS</text>
+      </svg>
+      <p class="mindmap-note">Your path, your own.</p>
+    </div>
+  </header>
+  <div class="contact-popup" id="contact-popup" role="region" aria-labelledby="contact-popup-title" hidden>
+    <button class="contact-close" type="button" aria-label="Close contact popup">×</button>
+    <p class="eyebrow">Let’s connect</p>
+    <h2 id="contact-popup-title">Ready to take the next step?</h2>
+    <p>Register for CareerColors guidance or ask us a question on WhatsApp.</p>
+    <form class="register-form" id="registration-form">
+      <label for="applicant-name">Applicant name</label>
+      <input id="applicant-name" name="applicantName" type="text" autocomplete="name" maxlength="120" placeholder="Your full name" required>
+      <label for="current-profession">Current profession</label>
+      <select id="current-profession" name="profession" required>
+        <option value="" selected disabled>Select an option</option>
+        <option value="Student">Student</option>
+        <option value="Employee">Employee</option>
+        <option value="Business Owner">Business Owner</option>
+        <option value="Other">Other</option>
+      </select>
+      <div class="other-profession-field" id="other-profession-field" hidden>
+        <label for="other-profession">Please specify</label>
+        <input id="other-profession" name="otherProfession" type="text" maxlength="100" placeholder="Your current profession" disabled>
+      </div>
+      <button class="button button-dark" type="submit">Register on WhatsApp <span aria-hidden="true">↗</span></button>
+    </form>
+    <p class="contact-note">WhatsApp opens with your registration details, ready to send.</p>
+  </div>
+  <main>
+    <section class="page-hero">
+      <div class="page-hero-inner reveal">
+        <p class="eyebrow"><span class="eyebrow-dot"></span> Testimonials</p>
+        <h1>Stories that help<br>others find their <span>way.</span></h1>
+        <p class="hero-description">Explore what people are saying about CareerColors, or share your own experience to help another student or family take their next step.</p>
+        <a class="button button-dark" href="https://search.google.com/local/reviews?placeid=ChIJw8qKbXNBDjkR2snWTALvNzw" target="_blank" rel="noopener noreferrer">Read &amp; share a Google review <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <section class="content-section section-wrap">
+      <div class="content-grid">
+        <article class="content-card lilac reveal">
+          <h2>Hear from the community</h2>
+          <p>Read reviews from people who have experienced CareerColors guidance.</p>
+        </article>
+        <article class="content-card highlight reveal">
+          <h2>Your experience matters</h2>
+          <p>Your honest feedback can help others make informed choices about their education and future.</p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="footer-main"><a class="brand brand-footer" href="index.html" aria-label="CareerColors home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">career<span>colors</span></span></a><p>Know yourself. Grow within.<br>Shine beyond.</p><a class="footer-top" href="#">Back to the top <span aria-hidden="true">↑</span></a></div><div class="footer-bottom"><span>© <span id="current-year">2026</span> CareerColors</span><span>Discovering potential, one person at a time.</span></div></footer>
+  <aside class="test-widget" aria-label="Psychometric test">
+    <div class="test-popover" id="psychometric-test-popup" role="region" aria-labelledby="psychometric-test-title" hidden>
+      <button class="test-close" type="button" aria-label="Close psychometric test popup">×</button>
+      <p class="eyebrow">Explore your strengths</p>
+      <h2 id="psychometric-test-title">Ready to find your direction?</h2>
+      <p>Take the CareerColors psychometric test and discover what makes you unique.</p>
+      <a class="button button-dark test-link" href="https://careercolors.edumilestones.com/">Take the test <span aria-hidden="true">↗</span></a>
+    </div>
+    <button class="test-toggle" type="button" aria-label="Open psychometric test" aria-expanded="false" aria-controls="psychometric-test-popup">
+      <span aria-hidden="true">◎</span>
+    </button>
+  </aside>
+  <script src="anime.js"></script>
+</body>
+</html>
